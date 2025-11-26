@@ -1,0 +1,5 @@
+{
+  "name": "TensorStax Clone",
+  "description": "A pixel-perfect clone of the TensorStax landing page using React and Tailwind CSS.",
+  "requestFramePermissions": []
+}
