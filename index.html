@@ -3,36 +3,70 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>TensorStax</title>
+
+    <title>Ava Chen — Product Designer</title>
+    <meta
+      name="description"
+      content="Ava Chen is a product designer specializing in mobile-first UI/UX, design systems, and brand experiences. View selected work and get in touch."
+    />
+    <meta property="og:title" content="Ava Chen — Product Designer" />
+    <meta
+      property="og:description"
+      content="A mobile-first designer portfolio with selected projects, background, and contact."
+    />
+
     <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+
     <script>
       tailwind.config = {
         theme: {
           extend: {
             colors: {
               brand: {
-                orange: '#FF4D29', // Approximate from image
+                orange: '#FF4D29',
                 dark: '#050505',
-                gray: '#1A1A1A'
-              }
+                gray: '#1A1A1A',
+              },
             },
             fontFamily: {
               sans: ['Inter', 'sans-serif'],
               mono: ['JetBrains Mono', 'monospace'],
-            }
-          }
-        }
-      }
+            },
+          },
+        },
+      };
     </script>
+
     <style>
       body {
         background-color: #000;
         color: #fff;
       }
-      /* Custom scrollbar for aesthetics */
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+      }
+
+      .no-scrollbar::-webkit-scrollbar {
+        display: none;
+      }
+      .no-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+      }
+
       ::-webkit-scrollbar {
         width: 8px;
       }
@@ -47,21 +81,22 @@
         background: #555;
       }
     </style>
-  <script type="importmap">
-{
-  "imports": {
-    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.554.0",
-    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
-    "react/": "https://aistudiocdn.com/react@^19.2.0/",
-    "react": "https://aistudiocdn.com/react@^19.2.0",
-    "gsap": "https://esm.sh/gsap@3.12.5",
-    "gsap/ScrollTrigger": "https://esm.sh/gsap@3.12.5/ScrollTrigger",
-    "@gsap/react": "https://esm.sh/@gsap/react@2.1.0?external=react,react-dom",
-    "gsap/": "https://aistudiocdn.com/gsap@^3.13.0/"
-  }
-}
-</script>
-</head>
+
+    <script type="importmap">
+      {
+        "imports": {
+          "lucide-react": "https://aistudiocdn.com/lucide-react@^0.554.0",
+          "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+          "react/": "https://aistudiocdn.com/react@^19.2.0/",
+          "react": "https://aistudiocdn.com/react@^19.2.0",
+          "gsap": "https://esm.sh/gsap@3.12.5",
+          "gsap/ScrollTrigger": "https://esm.sh/gsap@3.12.5/ScrollTrigger",
+          "@gsap/react": "https://esm.sh/@gsap/react@2.1.0?external=react,react-dom",
+          "gsap/": "https://aistudiocdn.com/gsap@^3.13.0/"
+        }
+      }
+    </script>
+  </head>
   <body>
     <div id="root"></div>
     <script type="module" src="/index.tsx"></script>
